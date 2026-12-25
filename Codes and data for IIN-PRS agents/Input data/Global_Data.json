@@ -1,0 +1,6 @@
+{
+  "infrastructures_information": "infrastructures_information.json",
+  "population_data": "population_data.json",
+  "load_distribution": "load_distribution.json",
+  "resource_constraints_per_day": "resource_constraints_per_day.json"
+}

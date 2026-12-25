@@ -1,0 +1,23 @@
+{
+  "resource_constraints": {
+    "repair_teams": {
+      "resource_demand_type_1": {
+       "resource_per_day":10,
+        "cost_per_day": 50
+      },
+      "resource_demand_type_2": {
+        "resource_per_day":15,
+        "cost_per_day": 70
+      },
+      "resource_demand_type_3": {
+        "resource_per_day":10,
+        "cost_per_day": 100
+      }
+    },
+    "available_materials": {
+      "power": 1000,
+      "water": 800,
+      "gas": 600
+    }
+  }
+}

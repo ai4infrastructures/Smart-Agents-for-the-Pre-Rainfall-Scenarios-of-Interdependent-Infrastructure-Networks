@@ -1,0 +1,7205 @@
+[
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "real_time_rainfall_event_extractor"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool obtains the real-time rainfall forecast from the configured provider or reads it from real_time_rainfall_event.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "real_time_rainfall_event_extractor"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool obtains the real-time rainfall forecast from the configured provider or reads it from real_time_rainfall_event.json. It stores the forecast in real_time_rainfall_event.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "real_time_rainfall_event_extractor"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "real_time_rainfall_event.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "failure_node_extractor_for_HECRAS_simulations_under_real_time_rainfall_event"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool identifies directly failed facilities in the real-time rainfall scenario."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "failure_node_extractor_for_HECRAS_simulations_under_real_time_rainfall_event"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool identifies directly failed facilities in the real-time rainfall scenario. It reads real_time_rainfall_event.json using its path in Global_Data.json. HEC-RAS simulates inundation from the rainfall data. The tool compares the maximum water depth at each facility with its failure threshold. It writes the directly failed facility nodes to failure_node_after_HECRAS_simulations.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "failure_node_extractor_for_HECRAS_simulations_under_real_time_rainfall_event"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "real_time_rainfall_event.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "failure_node_extractor_for_HECRAS_simulations_under_real_time_rainfall_event"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "failure_node_after_HECRAS_simulations.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "shapefile_network_converter"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool converts infrastructure shapefiles to network data."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "shapefile_network_converter"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool converts infrastructure shapefiles to network data. It reads the shapefile information using the file paths in Global_Data.json. It writes the infrastructure networks to infrastructures_networks.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "shapefile_network_converter"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "infrastructures_information.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "shapefile_network_converter"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "infrastructures_networks.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "network_generator_for_interdependent_critical_infrastructures"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool builds a network of interdependent critical infrastructures."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "network_generator_for_interdependent_critical_infrastructures"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool builds a network of interdependent critical infrastructures. It reads the infrastructure networks using the file paths in Global_Data.json. It writes the interdependent infrastructure network to interdependent_critical_infrastructures_networks.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "network_generator_for_interdependent_critical_infrastructures"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "infrastructures_networks.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "network_generator_for_interdependent_critical_infrastructures"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "interdependent_critical_infrastructures_networks.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Load_Capacity_model_with_uniform_load_redistribution"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool simulates cascading failures with uniform load redistribution."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Load_Capacity_model_with_uniform_load_redistribution"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool simulates cascading failures with uniform load redistribution. It reads the infrastructure networks, the directly failed facility nodes, and the initial load distribution using the file paths in Global_Data.json. It writes the cascade failure results to cascade_failure_simulator_based_on_Load_Capacity_model_with_uniform_load_redistribution.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Load_Capacity_model_with_uniform_load_redistribution"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "interdependent_critical_infrastructures_networks.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Load_Capacity_model_with_uniform_load_redistribution"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "failure_node_after_HECRAS_simulations.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Load_Capacity_model_with_uniform_load_redistribution"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "load_distribution.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Load_Capacity_model_with_uniform_load_redistribution"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Load_Capacity_model_with_uniform_load_redistribution.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Load_Capacity_model_with_proportional_load_redistribution"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool simulates cascading failures with proportional load redistribution."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Load_Capacity_model_with_proportional_load_redistribution"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool simulates cascading failures with proportional load redistribution. It reads the infrastructure networks, the directly failed facility nodes, and the initial load distribution using the file paths in Global_Data.json. It writes the cascade failure results to cascade_failure_simulator_based_on_Load_Capacity_model_with_proportional_load_redistribution.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Load_Capacity_model_with_proportional_load_redistribution"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "interdependent_critical_infrastructures_networks.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Load_Capacity_model_with_proportional_load_redistribution"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "failure_node_after_HECRAS_simulations.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Load_Capacity_model_with_proportional_load_redistribution"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "load_distribution.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Load_Capacity_model_with_proportional_load_redistribution"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Load_Capacity_model_with_proportional_load_redistribution.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Load_Capacity_model_with_nearest_neighbour_load_redistribution"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool simulates cascading failures with nearest-neighbor load redistribution."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Load_Capacity_model_with_nearest_neighbour_load_redistribution"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool simulates cascading failures with nearest-neighbor load redistribution. It reads the infrastructure networks, the directly failed facility nodes, and the initial load distribution using the file paths in Global_Data.json. It writes the cascade failure results to cascade_failure_simulator_based_on_Load_Capacity_model_with_nearest_neighbour_load_redistribution.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Load_Capacity_model_with_nearest_neighbour_load_redistribution"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "interdependent_critical_infrastructures_networks.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Load_Capacity_model_with_nearest_neighbour_load_redistribution"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "failure_node_after_HECRAS_simulations.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Load_Capacity_model_with_nearest_neighbour_load_redistribution"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "load_distribution.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Load_Capacity_model_with_nearest_neighbour_load_redistribution"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Load_Capacity_model_with_nearest_neighbour_load_redistribution.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Monte_Carlo_model"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool simulates cascading failures using the Monte Carlo model."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Monte_Carlo_model"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool simulates cascading failures using the Monte Carlo model. It reads the infrastructure networks and the directly failed facility nodes using the file paths in Global_Data.json. It writes the simulation results to cascade_failure_simulator_based_on_Monte_Carlo_model.json and records the file path in Global_Data.json. Simulation records are generated even when the initial failure set is empty."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Monte_Carlo_model"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "interdependent_critical_infrastructures_networks.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Monte_Carlo_model"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "failure_node_after_HECRAS_simulations.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Monte_Carlo_model"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Monte_Carlo_model.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Motter_Lai_model"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool simulates cascading failures using the Motter–Lai model."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Motter_Lai_model"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool simulates cascading failures using the Motter–Lai model. It reads the infrastructure networks and the directly failed facility nodes using the file paths in Global_Data.json. It writes the cascade failure results to cascade_failure_simulator_based_on_Motter_Lai_model.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Motter_Lai_model"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "interdependent_critical_infrastructures_networks.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Motter_Lai_model"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "failure_node_after_HECRAS_simulations.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Motter_Lai_model"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Motter_Lai_model.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "post_disaster_assessment_based_on_average_path_length"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool assesses the network using average path length."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "post_disaster_assessment_based_on_average_path_length"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool assesses the network using average path length. It reads the infrastructure networks and the Motter–Lai cascade results using the file paths in Global_Data.json. It writes the average path lengths before and after the cascade to post_disaster_assessment_based_on_average_path_length.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "post_disaster_assessment_based_on_average_path_length"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "interdependent_critical_infrastructures_networks.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "post_disaster_assessment_based_on_average_path_length"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Motter_Lai_model.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "post_disaster_assessment_based_on_average_path_length"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "post_disaster_assessment_based_on_average_path_length.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "post_disaster_assessment_based_on_connectivity"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool assesses the network using connectivity."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "post_disaster_assessment_based_on_connectivity"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool assesses the network using connectivity. It reads the infrastructure networks and the Motter–Lai cascade results using the file paths in Global_Data.json. It writes the connectivity values before and after the cascade to post_disaster_assessment_based_on_connectivity.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "post_disaster_assessment_based_on_connectivity"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "interdependent_critical_infrastructures_networks.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "post_disaster_assessment_based_on_connectivity"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Motter_Lai_model.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "post_disaster_assessment_based_on_connectivity"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "post_disaster_assessment_based_on_connectivity.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "post_disaster_assessment_based_on_diameter"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool assesses the network using diameter."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "post_disaster_assessment_based_on_diameter"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool assesses the network using diameter. It reads the infrastructure networks and the Motter–Lai cascade results using the file paths in Global_Data.json. It writes the network diameters before and after the cascade to post_disaster_assessment_based_on_diameter.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "post_disaster_assessment_based_on_diameter"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "interdependent_critical_infrastructures_networks.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "post_disaster_assessment_based_on_diameter"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Motter_Lai_model.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "post_disaster_assessment_based_on_diameter"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "post_disaster_assessment_based_on_diameter.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "post_disaster_assessment_based_on_global_network_efficiency"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool assesses the network using directed global network efficiency."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "post_disaster_assessment_based_on_global_network_efficiency"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool assesses the network using directed global network efficiency. It reads the infrastructure networks and the Motter–Lai cascade results using the file paths in Global_Data.json. It writes the global network efficiency values before and after the cascade to post_disaster_assessment_based_on_global_network_efficiency.json and records the file path in Global_Data.json. The metric averages inverse unweighted shortest-path lengths over distinct ordered node pairs, with zero contribution from unreachable pairs."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "post_disaster_assessment_based_on_global_network_efficiency"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "interdependent_critical_infrastructures_networks.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "post_disaster_assessment_based_on_global_network_efficiency"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Motter_Lai_model.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "post_disaster_assessment_based_on_global_network_efficiency"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "post_disaster_assessment_based_on_global_network_efficiency.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "post_disaster_assessment_based_on_node_accessibility"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool assesses the network using node accessibility."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "post_disaster_assessment_based_on_node_accessibility"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool assesses the network using node accessibility. It reads the infrastructure networks and the Motter–Lai cascade results using the file paths in Global_Data.json. It writes the node accessibility values before and after the cascade to post_disaster_assessment_based_on_node_accessibility.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "post_disaster_assessment_based_on_node_accessibility"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "interdependent_critical_infrastructures_networks.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "post_disaster_assessment_based_on_node_accessibility"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Motter_Lai_model.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "post_disaster_assessment_based_on_node_accessibility"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "post_disaster_assessment_based_on_node_accessibility.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_betweenness"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool determines a recovery order based on betweenness."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_betweenness"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool determines a recovery order based on betweenness. It reads the infrastructure networks and the cascade-failed facility nodes using the file paths in Global_Data.json. It writes the recovery order to recovery_order_determined_based_on_betweenness.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_betweenness"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "interdependent_critical_infrastructures_networks.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_betweenness"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Motter_Lai_model.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_betweenness"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_betweenness.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_betweenness_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool assesses service recovery for the betweenness-based recovery order."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_betweenness_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool assesses service recovery for the betweenness-based recovery order. It reads the infrastructure networks, the service populations, and the betweenness-based recovery order using the file paths in Global_Data.json. It writes the cumulative restored population at each repair step and the area under the recovery curve to during_recovery_assessment_of_betweenness_based_recovery_order.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_betweenness_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "interdependent_critical_infrastructures_networks.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_betweenness_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "population_data.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_betweenness_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_betweenness.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_betweenness_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_betweenness_based_recovery_order.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_node_degree"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool determines a recovery order based on node degree."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_node_degree"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool determines a recovery order based on node degree. It reads the infrastructure networks and the cascade-failed facility nodes using the file paths in Global_Data.json. It writes the recovery order to recovery_order_determined_based_on_node_degree.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_node_degree"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "interdependent_critical_infrastructures_networks.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_node_degree"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Motter_Lai_model.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_node_degree"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_node_degree.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_node_degree_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool assesses service recovery for the node-degree-based recovery order."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_node_degree_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool assesses service recovery for the node-degree-based recovery order. It reads the infrastructure networks, the service populations, and the node-degree-based recovery order using the file paths in Global_Data.json. It writes the cumulative restored population at each repair step and the area under the recovery curve to during_recovery_assessment_of_node_degree_based_recovery_order.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_node_degree_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "interdependent_critical_infrastructures_networks.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_node_degree_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "population_data.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_node_degree_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_node_degree.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_node_degree_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_node_degree_based_recovery_order.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_propagation_ranges"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool determines a recovery order based on propagation ranges."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_propagation_ranges"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool determines a recovery order based on propagation ranges. It reads the infrastructure networks and the cascade-failed facility nodes using the file paths in Global_Data.json. It writes the recovery order to recovery_order_determined_based_on_propagation_ranges.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_propagation_ranges"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "interdependent_critical_infrastructures_networks.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_propagation_ranges"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Motter_Lai_model.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_propagation_ranges"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_propagation_ranges.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_propagation_ranges_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool assesses service recovery for the propagation-range-based recovery order."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_propagation_ranges_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool assesses service recovery for the propagation-range-based recovery order. It reads the infrastructure networks, the service populations, and the propagation-range-based recovery order using the file paths in Global_Data.json. It writes the cumulative restored population at each repair step and the area under the recovery curve to during_recovery_assessment_of_propagation_ranges_based_recovery_order.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_propagation_ranges_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "interdependent_critical_infrastructures_networks.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_propagation_ranges_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "population_data.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_propagation_ranges_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_propagation_ranges.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_propagation_ranges_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_propagation_ranges_based_recovery_order.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_GSCC_by_GA"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool determines a GSCC-based recovery order using a GA."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_GSCC_by_GA"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool determines a GSCC-based recovery order using a GA. It reads the infrastructure networks and the cascade-failed facility nodes using the file paths in Global_Data.json. It writes the recovery order to recovery_order_determined_based_on_GSCC_by_GA.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_GSCC_by_GA"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "interdependent_critical_infrastructures_networks.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_GSCC_by_GA"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Motter_Lai_model.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_GSCC_by_GA"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_GSCC_by_GA.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_GA_derived_GSCC_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool assesses service recovery for the GA-derived GSCC-based recovery order."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_GA_derived_GSCC_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool assesses service recovery for the GA-derived GSCC-based recovery order. It reads the infrastructure networks, the service populations, and the GA-derived GSCC-based recovery order using the file paths in Global_Data.json. It writes the cumulative restored population at each repair step and the area under the recovery curve to during_recovery_assessment_of_GA_derived_GSCC_based_recovery_order.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_GA_derived_GSCC_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "interdependent_critical_infrastructures_networks.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_GA_derived_GSCC_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "population_data.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_GA_derived_GSCC_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_GSCC_by_GA.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_GA_derived_GSCC_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_GA_derived_GSCC_based_recovery_order.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_GSCC_by_SA"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool determines a GSCC-based recovery order using an SA."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_GSCC_by_SA"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool determines a GSCC-based recovery order using an SA. It reads the infrastructure networks and the cascade-failed facility nodes using the file paths in Global_Data.json. It writes the recovery order to recovery_order_determined_based_on_GSCC_by_SA.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_GSCC_by_SA"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "interdependent_critical_infrastructures_networks.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_GSCC_by_SA"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Motter_Lai_model.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_GSCC_by_SA"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_GSCC_by_SA.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_SA_derived_GSCC_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool assesses service recovery for the SA-derived GSCC-based recovery order."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_SA_derived_GSCC_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool assesses service recovery for the SA-derived GSCC-based recovery order. It reads the infrastructure networks, the service populations, and the SA-derived GSCC-based recovery order using the file paths in Global_Data.json. It writes the cumulative restored population at each repair step and the area under the recovery curve to during_recovery_assessment_of_SA_derived_GSCC_based_recovery_order.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_SA_derived_GSCC_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "interdependent_critical_infrastructures_networks.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_SA_derived_GSCC_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "population_data.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_SA_derived_GSCC_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_GSCC_by_SA.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_SA_derived_GSCC_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_SA_derived_GSCC_based_recovery_order.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_population_by_GA"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool determines a population-based recovery order using a genetic algorithm."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_population_by_GA"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool determines a population-based recovery order using a genetic algorithm. It reads the infrastructure networks, the cascade-failed facility nodes, and the service populations using the file paths in Global_Data.json. It writes the recovery order and the cumulative restored population at each repair step to recovery_order_determined_based_on_population_by_GA.json and records the file path in Global_Data.json. Service availability depends on operational upstream suppliers, network connectivity, and cross-system dependencies."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_population_by_GA"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "interdependent_critical_infrastructures_networks.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_population_by_GA"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Motter_Lai_model.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_population_by_GA"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "population_data.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_population_by_GA"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_population_by_GA.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_GA_derived_population_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool assesses service recovery for the GA-derived population-based recovery order."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_GA_derived_population_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool assesses service recovery for the GA-derived population-based recovery order. It reads the infrastructure networks, the service populations, and the GA-derived population-based recovery order using the file paths in Global_Data.json. It writes the cumulative restored population at each repair step and the area under the recovery curve to during_recovery_assessment_of_GA_derived_population_based_recovery_order.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_GA_derived_population_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "interdependent_critical_infrastructures_networks.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_GA_derived_population_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "population_data.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_GA_derived_population_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_population_by_GA.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_GA_derived_population_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_GA_derived_population_based_recovery_order.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_population_by_SA"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool determines a population-based recovery order using simulated annealing."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_population_by_SA"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool determines a population-based recovery order using simulated annealing. It reads the infrastructure networks, the cascade-failed facility nodes, and the service populations using the file paths in Global_Data.json. It writes the recovery order and the cumulative restored population at each repair step to recovery_order_determined_based_on_population_by_SA.json and records the file path in Global_Data.json. Service availability depends on operational upstream suppliers, network connectivity, and cross-system dependencies."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_population_by_SA"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "interdependent_critical_infrastructures_networks.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_population_by_SA"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Motter_Lai_model.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_population_by_SA"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "population_data.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_population_by_SA"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_population_by_SA.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_SA_derived_population_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool assesses service recovery for the SA-derived population-based recovery order."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_SA_derived_population_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool assesses service recovery for the SA-derived population-based recovery order. It reads the infrastructure networks, the service populations, and the SA-derived population-based recovery order using the file paths in Global_Data.json. It writes the cumulative restored population at each repair step and the area under the recovery curve to during_recovery_assessment_of_SA_derived_population_based_recovery_order.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_SA_derived_population_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "interdependent_critical_infrastructures_networks.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_SA_derived_population_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "population_data.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_SA_derived_population_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_population_by_SA.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_SA_derived_population_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_SA_derived_population_based_recovery_order.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "network_generator_for_resource_constrained_interdependent_critical_infrastructures"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool builds a resource-constrained network of interdependent critical infrastructures."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "network_generator_for_resource_constrained_interdependent_critical_infrastructures"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool builds a resource-constrained network of interdependent critical infrastructures. It reads the infrastructure networks using the file paths in Global_Data.json. It writes the network with synthetic repair resource requirements to resource_constrained_interdependent_critical_infrastructures_networks.json and records the file path in Global_Data.json. The resource generator uses seed 0 by default."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "network_generator_for_resource_constrained_interdependent_critical_infrastructures"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "infrastructures_networks.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "network_generator_for_resource_constrained_interdependent_critical_infrastructures"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "resource_constrained_interdependent_critical_infrastructures_networks.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_plan_determined_based_on_WCC_by_GA"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool determines a WCC-based recovery plan using a GA."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_plan_determined_based_on_WCC_by_GA"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool determines a WCC-based recovery plan using a GA. It reads the resource-constrained infrastructure networks, the cascade-failed facility nodes, the service populations, and the daily resource constraints using the file paths in Global_Data.json. It writes the recovery plan to recovery_plan_determined_based_on_WCC_by_GA.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_plan_determined_based_on_WCC_by_GA"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Motter_Lai_model.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_plan_determined_based_on_WCC_by_GA"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "population_data.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_plan_determined_based_on_WCC_by_GA"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "resource_constrained_interdependent_critical_infrastructures_networks.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_plan_determined_based_on_WCC_by_GA"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "resource_constraints_per_day.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_plan_determined_based_on_WCC_by_GA"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "recovery_plan_determined_based_on_WCC_by_GA.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_plan_determined_based_on_population_by_GA"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool determines a population-based recovery plan using a GA."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_plan_determined_based_on_population_by_GA"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool determines a population-based recovery plan using a GA. It reads the resource-constrained infrastructure networks, the cascade-failed facility nodes, the service populations, and the daily resource constraints using the file paths in Global_Data.json. It writes the recovery plan to recovery_plan_determined_based_on_population_by_GA.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_plan_determined_based_on_population_by_GA"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Motter_Lai_model.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_plan_determined_based_on_population_by_GA"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "population_data.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_plan_determined_based_on_population_by_GA"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "resource_constrained_interdependent_critical_infrastructures_networks.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_plan_determined_based_on_population_by_GA"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "resource_constraints_per_day.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_plan_determined_based_on_population_by_GA"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "recovery_plan_determined_based_on_population_by_GA.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_plan_determined_based_on_clustering_coefficient"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool determines a recovery plan based on the clustering coefficient."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_plan_determined_based_on_clustering_coefficient"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool determines a recovery plan based on the clustering coefficient. It reads the resource-constrained infrastructure networks, the cascade-failed facility nodes, and the daily resource constraints using the file paths in Global_Data.json. It writes the recovery plan to recovery_plan_determined_based_on_clustering_coefficient.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_plan_determined_based_on_clustering_coefficient"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Motter_Lai_model.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_plan_determined_based_on_clustering_coefficient"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "resource_constrained_interdependent_critical_infrastructures_networks.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_plan_determined_based_on_clustering_coefficient"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "resource_constraints_per_day.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_plan_determined_based_on_clustering_coefficient"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "recovery_plan_determined_based_on_clustering_coefficient.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_plan_determined_under_resource_constraints"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool selects facilities for repair under three fixed resource caps using integer linear programming."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_plan_determined_under_resource_constraints"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool selects facilities for repair under three fixed resource caps using integer linear programming. It reads the resource-constrained infrastructure networks, the cascade-failed facility nodes, and the service populations using the file paths in Global_Data.json. It writes the selected facilities, resource use, and modeled service restoration to recovery_plan_determined_under_resource_constraints.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_plan_determined_under_resource_constraints"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Motter_Lai_model.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_plan_determined_under_resource_constraints"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "population_data.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_plan_determined_under_resource_constraints"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "resource_constrained_interdependent_critical_infrastructures_networks.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_plan_determined_under_resource_constraints"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "recovery_plan_determined_under_resource_constraints.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_plan_determined_under_cost_constraints"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool selects facilities for repair under a total cost cap using integer linear programming."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_plan_determined_under_cost_constraints"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool selects facilities for repair under a total cost cap using integer linear programming. It reads the resource-constrained infrastructure networks, the cascade-failed facility nodes, and the service populations using the file paths in Global_Data.json. It writes the selected facilities, cost, and modeled service restoration to recovery_plan_determined_under_cost_constraints.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_plan_determined_under_cost_constraints"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Motter_Lai_model.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_plan_determined_under_cost_constraints"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "population_data.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_plan_determined_under_cost_constraints"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "resource_constrained_interdependent_critical_infrastructures_networks.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_plan_determined_under_cost_constraints"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "recovery_plan_determined_under_cost_constraints.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "ten_year_rainfall_event_extractor"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool reads the ten-year design rainfall data from ten_year_rainfall_event.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "ten_year_rainfall_event_extractor"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool reads the ten-year design rainfall data from ten_year_rainfall_event.json. It records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "ten_year_rainfall_event_extractor"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "ten_year_rainfall_event.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "failure_node_extractor_for_HECRAS_simulations_under_ten_year_rainfall_event"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool identifies directly failed facilities in the ten-year rainfall scenario."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "failure_node_extractor_for_HECRAS_simulations_under_ten_year_rainfall_event"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool identifies directly failed facilities in the ten-year rainfall scenario. It reads ten_year_rainfall_event.json using its path in Global_Data.json. HEC-RAS simulates inundation from the rainfall data. The tool compares the maximum water depth at each facility with its failure threshold. It writes the directly failed facility nodes to failure_node_after_HECRAS_simulations.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "failure_node_extractor_for_HECRAS_simulations_under_ten_year_rainfall_event"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "ten_year_rainfall_event.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "failure_node_extractor_for_HECRAS_simulations_under_ten_year_rainfall_event"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "failure_node_after_HECRAS_simulations.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "fifty_year_rainfall_event_extractor"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool reads the fifty-year design rainfall data from fifty_year_rainfall_event.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "fifty_year_rainfall_event_extractor"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool reads the fifty-year design rainfall data from fifty_year_rainfall_event.json. It records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "fifty_year_rainfall_event_extractor"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "fifty_year_rainfall_event.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "failure_node_extractor_for_HECRAS_simulations_under_fifty_year_rainfall_event"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool identifies directly failed facilities in the fifty-year rainfall scenario."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "failure_node_extractor_for_HECRAS_simulations_under_fifty_year_rainfall_event"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool identifies directly failed facilities in the fifty-year rainfall scenario. It reads fifty_year_rainfall_event.json using its path in Global_Data.json. HEC-RAS simulates inundation from the rainfall data. The tool compares the maximum water depth at each facility with its failure threshold. It writes the directly failed facility nodes to failure_node_after_HECRAS_simulations.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "failure_node_extractor_for_HECRAS_simulations_under_fifty_year_rainfall_event"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "fifty_year_rainfall_event.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "failure_node_extractor_for_HECRAS_simulations_under_fifty_year_rainfall_event"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "failure_node_after_HECRAS_simulations.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "one_hundred_year_rainfall_event_extractor"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool reads the one-hundred-year design rainfall data from one_hundred_year_rainfall_event.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "one_hundred_year_rainfall_event_extractor"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool reads the one-hundred-year design rainfall data from one_hundred_year_rainfall_event.json. It records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "one_hundred_year_rainfall_event_extractor"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "one_hundred_year_rainfall_event.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "failure_node_extractor_for_HECRAS_simulations_under_one_hundred_year_rainfall_event"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool identifies directly failed facilities in the one-hundred-year rainfall scenario."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "failure_node_extractor_for_HECRAS_simulations_under_one_hundred_year_rainfall_event"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool identifies directly failed facilities in the one-hundred-year rainfall scenario. It reads one_hundred_year_rainfall_event.json using its path in Global_Data.json. HEC-RAS simulates inundation from the rainfall data. The tool compares the maximum water depth at each facility with its failure threshold. It writes the directly failed facility nodes to failure_node_after_HECRAS_simulations.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "failure_node_extractor_for_HECRAS_simulations_under_one_hundred_year_rainfall_event"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "one_hundred_year_rainfall_event.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "failure_node_extractor_for_HECRAS_simulations_under_one_hundred_year_rainfall_event"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "failure_node_after_HECRAS_simulations.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "real_time_rainfall_event_extractor"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "real_time_rainfall_event.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "one_hundred_year_rainfall_event_extractor"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "one_hundred_year_rainfall_event.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "fifty_year_rainfall_event_extractor"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "fifty_year_rainfall_event.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "ten_year_rainfall_event_extractor"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "ten_year_rainfall_event.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_population_by_tabu_search"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "interdependent_critical_infrastructures_networks.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_population_by_tabu_search"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Motter_Lai_model.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_population_by_tabu_search"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "population_data.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_population_by_tabu_search"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_population_by_tabu_search.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_tabu_derived_population_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "interdependent_critical_infrastructures_networks.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_tabu_derived_population_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "population_data.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_tabu_derived_population_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_population_by_tabu_search.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_tabu_derived_population_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_tabu_derived_population_based_recovery_order.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "inundation_depth_extractor_for_roads_and_water_pipes"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "Transportation-Irma.csv"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "inundation_depth_extractor_for_roads_and_water_pipes"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "Water-Irma.csv"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "inundation_depth_extractor_for_roads_and_water_pipes"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "inundation_depth_extractor_for_roads_and_water_pipes.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "road_failure_extractor_based_on_inundation_depth"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "inundation_depth_extractor_for_roads_and_water_pipes.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "road_failure_extractor_based_on_inundation_depth"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "road_failure_extractor_based_on_inundation_depth.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "water_pipe_failure_extractor_based_on_inundation_depth"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "inundation_depth_extractor_for_roads_and_water_pipes.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "water_pipe_failure_extractor_based_on_inundation_depth"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "water_pipe_failure_extractor_based_on_inundation_depth.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "initial_flood_failure_assessment_for_roads_and_water_pipes"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "inundation_depth_extractor_for_roads_and_water_pipes.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "initial_flood_failure_assessment_for_roads_and_water_pipes"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "road_failure_extractor_based_on_inundation_depth.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "initial_flood_failure_assessment_for_roads_and_water_pipes"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "water_pipe_failure_extractor_based_on_inundation_depth.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "initial_flood_failure_assessment_for_roads_and_water_pipes"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "initial_flood_failure_assessment_for_roads_and_water_pipes.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "service_recovery_simulator_based_on_iReCoDeS"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "VirtualCommunity_Main.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "service_recovery_simulator_based_on_iReCoDeS"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "VirtualCommunity_ComponentLibrary.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "service_recovery_simulator_based_on_iReCoDeS"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "VirtualCommunity_SystemConfiguration.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "service_recovery_simulator_based_on_iReCoDeS"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "potential_path_sets.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "service_recovery_simulator_based_on_iReCoDeS"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "example_2_damage_input.txt"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "service_recovery_simulator_based_on_iReCoDeS"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "service_recovery_simulator_based_on_iReCoDeS.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "electricity_and_water_service_loss_based_on_unmet_demand"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "service_recovery_simulator_based_on_iReCoDeS.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "electricity_and_water_service_loss_based_on_unmet_demand"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "electricity_and_water_service_loss_based_on_unmet_demand.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "electricity_recovery_time_based_on_demand_satisfaction"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "service_recovery_simulator_based_on_iReCoDeS.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "electricity_recovery_time_based_on_demand_satisfaction"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "electricity_recovery_time_based_on_demand_satisfaction.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "communication_recovery_time_based_on_demand_satisfaction"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "service_recovery_simulator_based_on_iReCoDeS.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "communication_recovery_time_based_on_demand_satisfaction"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "communication_recovery_time_based_on_demand_satisfaction.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "damaged_generator_and_line_extractor"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "case5_restoration.m"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "damaged_generator_and_line_extractor"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "damaged_generator_and_line_extractor.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "pre_repair_served_load_assessment_based_on_DC_power_flow"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "case5_restoration.m"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "pre_repair_served_load_assessment_based_on_DC_power_flow"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "damaged_generator_and_line_extractor.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "pre_repair_served_load_assessment_based_on_DC_power_flow"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "pre_repair_served_load_assessment_based_on_DC_power_flow.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "power_grid_recovery_plan_based_on_time_weighted_served_load"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "case5_restoration.m"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "power_grid_recovery_plan_based_on_time_weighted_served_load"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "damaged_generator_and_line_extractor.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "power_grid_recovery_plan_based_on_time_weighted_served_load"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "power_grid_recovery_plan_based_on_time_weighted_served_load.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "power_grid_recovery_plan_verifier_based_on_DC_power_flow"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "case5_restoration.m"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "power_grid_recovery_plan_verifier_based_on_DC_power_flow"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "pre_repair_served_load_assessment_based_on_DC_power_flow.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "power_grid_recovery_plan_verifier_based_on_DC_power_flow"
+      }
+    },
+    "r": {
+      "type": "HAS_INPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "power_grid_recovery_plan_based_on_time_weighted_served_load.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "power_grid_recovery_plan_verifier_based_on_DC_power_flow"
+      }
+    },
+    "r": {
+      "type": "HAS_OUTPUT"
+    },
+    "m": {
+      "labels": [
+        "IO"
+      ],
+      "properties": {
+        "name": "power_grid_recovery_plan_verifier_based_on_DC_power_flow.json"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_population_by_tabu_search"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool determines a population-based recovery order using tabu search."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_population_by_tabu_search"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool determines a population-based recovery order using tabu search. It reads the infrastructure networks, the cascade-failed facility nodes, and the service populations using the file paths in Global_Data.json. It writes the recovery order and the cumulative restored population at each repair step to recovery_order_determined_based_on_population_by_tabu_search.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_tabu_derived_population_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool assesses service recovery for the population-based recovery order determined using tabu search."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_tabu_derived_population_based_recovery_order"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool assesses service recovery for the population-based recovery order determined using tabu search. It reads the infrastructure networks, the service populations, and the tabu-search recovery order from the files indexed in Global_Data.json. It writes the cumulative restored population at each repair step and the area under the recovery curve to during_recovery_assessment_of_tabu_derived_population_based_recovery_order.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "inundation_depth_extractor_for_roads_and_water_pipes"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool extracts inundation depths for roads and water pipes."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "inundation_depth_extractor_for_roads_and_water_pipes"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool extracts inundation depths for roads and water pipes. It reads the road and water pipe inundation data using the file paths in Global_Data.json. It writes the inundation depths in feet, the record identifiers, and the number of records in each network to inundation_depth_extractor_for_roads_and_water_pipes.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "road_failure_extractor_based_on_inundation_depth"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool identifies road records with inundation depths above the road failure threshold."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "road_failure_extractor_based_on_inundation_depth"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool identifies road records with inundation depths above the road failure threshold. It reads the inundation depths and road record identifiers using the file path in Global_Data.json. It writes the identifiers of the failed road records and the threshold in feet to road_failure_extractor_based_on_inundation_depth.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "water_pipe_failure_extractor_based_on_inundation_depth"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool identifies water pipe records with inundation depths above the water pipe failure threshold."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "water_pipe_failure_extractor_based_on_inundation_depth"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool identifies water pipe records with inundation depths above the water pipe failure threshold. It reads the inundation depths and water pipe record identifiers using the file path in Global_Data.json. It writes the identifiers of the failed water pipe records and the threshold in feet to water_pipe_failure_extractor_based_on_inundation_depth.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "initial_flood_failure_assessment_for_roads_and_water_pipes"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool assesses initial flood failures in road and water supply networks."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "initial_flood_failure_assessment_for_roads_and_water_pipes"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool assesses initial flood failures in road and water supply networks. It reads the inundation data and the identifiers of the failed road and water pipe records using the file paths in Global_Data.json. It writes the identifiers, counts, and fractions of failed records for each network to initial_flood_failure_assessment_for_roads_and_water_pipes.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "service_recovery_simulator_based_on_iReCoDeS"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool simulates service recovery in interdependent infrastructure networks using iRe-CoDeS."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "service_recovery_simulator_based_on_iReCoDeS"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool simulates service recovery in interdependent infrastructure networks using iRe-CoDeS. It reads the main configuration file using the file path in Global_Data.json and loads the system configuration, component library, network paths, and damage data. It writes the supply, demand, and consumption time series for electricity, potable water, and high-level communication and the cumulative unmet demand for electricity and potable water to service_recovery_simulator_based_on_iReCoDeS.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "electricity_and_water_service_loss_based_on_unmet_demand"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool assesses electricity and potable water service losses based on unmet demand."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "electricity_and_water_service_loss_based_on_unmet_demand"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool assesses electricity and potable water service losses based on unmet demand. It reads the simulated demand and consumption time series for electricity and potable water using the file path in Global_Data.json. It writes the total demand, cumulative unmet demand, and fraction of demand unmet for each service to electricity_and_water_service_loss_based_on_unmet_demand.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "electricity_recovery_time_based_on_demand_satisfaction"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool determines the electricity recovery time based on demand satisfaction."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "electricity_recovery_time_based_on_demand_satisfaction"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool determines the electricity recovery time based on demand satisfaction. It reads the simulated electricity demand and consumption time series using the file path in Global_Data.json. It writes the recovery threshold and the first time step from which demand satisfaction remains above that threshold through the end of the simulation to electricity_recovery_time_based_on_demand_satisfaction.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "communication_recovery_time_based_on_demand_satisfaction"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool determines the high-level communication recovery time based on demand satisfaction."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "communication_recovery_time_based_on_demand_satisfaction"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool determines the high-level communication recovery time based on demand satisfaction. It reads the simulated high-level communication demand and consumption time series using the file path in Global_Data.json. It writes the recovery threshold and the first time step from which demand satisfaction remains above that threshold through the end of the simulation to communication_recovery_time_based_on_demand_satisfaction.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "damaged_generator_and_line_extractor"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool identifies damaged generators and transmission lines eligible for repair."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "damaged_generator_and_line_extractor"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool identifies damaged generators and transmission lines eligible for repair. It reads the MATPOWER network data and equipment damage flags using the file path in Global_Data.json. It writes the equipment types, identifiers, and initial availability to damaged_generator_and_line_extractor.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "pre_repair_served_load_assessment_based_on_DC_power_flow"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool determines the maximum load served before repairs using DC power flow."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "pre_repair_served_load_assessment_based_on_DC_power_flow"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool determines the maximum load served before repairs using DC power flow. It reads the MATPOWER network data and the list of damaged generators and transmission lines using the file paths in Global_Data.json. It writes the maximum served load, the load served at each bus, the generator outputs, the line flows, and the bus voltage angles to pre_repair_served_load_assessment_based_on_DC_power_flow.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "power_grid_recovery_plan_based_on_time_weighted_served_load"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool determines a two-period recovery plan for the power network by maximizing time-weighted served load under repair limits and DC power flow constraints."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "power_grid_recovery_plan_based_on_time_weighted_served_load"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool determines a two-period recovery plan for the power network by maximizing time-weighted served load under repair limits and DC power flow constraints. It reads the MATPOWER network data and the list of damaged generators and transmission lines using the file paths in Global_Data.json. It writes the repair schedule, dispatch, served loads, and time-weighted objective value to power_grid_recovery_plan_based_on_time_weighted_served_load.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "power_grid_recovery_plan_verifier_based_on_DC_power_flow"
+      }
+    },
+    "r": {
+      "type": "HAS_STEP"
+    },
+    "m": {
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "This tool verifies a power network recovery plan against the repair limits, nodal power balance, and equipment limits."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "power_grid_recovery_plan_verifier_based_on_DC_power_flow"
+      }
+    },
+    "r": {
+      "type": "HAS_DESCRIPTION"
+    },
+    "m": {
+      "labels": [
+        "Description"
+      ],
+      "properties": {
+        "text": "This tool verifies a power network recovery plan against the repair limits, nodal power balance, and equipment limits. It reads the MATPOWER network data, the pre-repair dispatch, and the proposed recovery plan using the file paths in Global_Data.json. It writes the feasibility of the plan, the verified served loads, and the recalculated objective value to power_grid_recovery_plan_verifier_based_on_DC_power_flow.json and records the file path in Global_Data.json."
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "shapefile_network_converter"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "network_generator_for_interdependent_critical_infrastructures"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "network_generator_for_interdependent_critical_infrastructures"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "real_time_rainfall_event_extractor"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "real_time_rainfall_event_extractor"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "failure_node_extractor_for_HECRAS_simulations_under_real_time_rainfall_event"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "failure_node_extractor_for_HECRAS_simulations_under_real_time_rainfall_event"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Motter_Lai_model"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Motter_Lai_model"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_betweenness"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Motter_Lai_model"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_node_degree"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Motter_Lai_model"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_propagation_ranges"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Motter_Lai_model"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_GSCC_by_GA"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Motter_Lai_model"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_GSCC_by_SA"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Motter_Lai_model"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_population_by_GA"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Motter_Lai_model"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_population_by_SA"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Motter_Lai_model"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "post_disaster_assessment_based_on_average_path_length"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Motter_Lai_model"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "post_disaster_assessment_based_on_connectivity"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Motter_Lai_model"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "post_disaster_assessment_based_on_diameter"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Motter_Lai_model"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "post_disaster_assessment_based_on_global_network_efficiency"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Motter_Lai_model"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "post_disaster_assessment_based_on_node_accessibility"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_betweenness"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_betweenness_based_recovery_order"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_node_degree"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_node_degree_based_recovery_order"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_propagation_ranges"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_propagation_ranges_based_recovery_order"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_GSCC_by_GA"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_GA_derived_GSCC_based_recovery_order"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_GSCC_by_SA"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_SA_derived_GSCC_based_recovery_order"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_population_by_GA"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_GA_derived_population_based_recovery_order"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_order_determined_based_on_population_by_SA"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "during_recovery_assessment_of_SA_derived_population_based_recovery_order"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "shapefile_network_converter"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "network_generator_for_resource_constrained_interdependent_critical_infrastructures"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "network_generator_for_resource_constrained_interdependent_critical_infrastructures"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "network_generator_for_interdependent_critical_infrastructures"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Motter_Lai_model"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_plan_determined_based_on_clustering_coefficient"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Motter_Lai_model"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_plan_determined_based_on_WCC_by_GA"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Motter_Lai_model"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_plan_determined_based_on_population_by_GA"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Motter_Lai_model"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_plan_determined_under_resource_constraints"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Motter_Lai_model"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "recovery_plan_determined_under_cost_constraints"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "failure_node_extractor_for_HECRAS_simulations_under_real_time_rainfall_event"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Load_Capacity_model_with_uniform_load_redistribution"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "failure_node_extractor_for_HECRAS_simulations_under_real_time_rainfall_event"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Load_Capacity_model_with_proportional_load_redistribution"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "failure_node_extractor_for_HECRAS_simulations_under_real_time_rainfall_event"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Load_Capacity_model_with_nearest_neighbour_load_redistribution"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "failure_node_extractor_for_HECRAS_simulations_under_real_time_rainfall_event"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Monte_Carlo_model"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "network_generator_for_interdependent_critical_infrastructures"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "one_hundred_year_rainfall_event_extractor"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "one_hundred_year_rainfall_event_extractor"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "failure_node_extractor_for_HECRAS_simulations_under_one_hundred_year_rainfall_event"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "failure_node_extractor_for_HECRAS_simulations_under_one_hundred_year_rainfall_event"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Motter_Lai_model"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "failure_node_extractor_for_HECRAS_simulations_under_one_hundred_year_rainfall_event"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Load_Capacity_model_with_uniform_load_redistribution"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "failure_node_extractor_for_HECRAS_simulations_under_one_hundred_year_rainfall_event"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Load_Capacity_model_with_proportional_load_redistribution"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "failure_node_extractor_for_HECRAS_simulations_under_one_hundred_year_rainfall_event"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Load_Capacity_model_with_nearest_neighbour_load_redistribution"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "failure_node_extractor_for_HECRAS_simulations_under_one_hundred_year_rainfall_event"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Monte_Carlo_model"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "network_generator_for_interdependent_critical_infrastructures"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "fifty_year_rainfall_event_extractor"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "fifty_year_rainfall_event_extractor"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "failure_node_extractor_for_HECRAS_simulations_under_fifty_year_rainfall_event"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "failure_node_extractor_for_HECRAS_simulations_under_fifty_year_rainfall_event"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Motter_Lai_model"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "failure_node_extractor_for_HECRAS_simulations_under_fifty_year_rainfall_event"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Load_Capacity_model_with_uniform_load_redistribution"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "failure_node_extractor_for_HECRAS_simulations_under_fifty_year_rainfall_event"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Load_Capacity_model_with_proportional_load_redistribution"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "failure_node_extractor_for_HECRAS_simulations_under_fifty_year_rainfall_event"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Load_Capacity_model_with_nearest_neighbour_load_redistribution"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "failure_node_extractor_for_HECRAS_simulations_under_fifty_year_rainfall_event"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Monte_Carlo_model"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "network_generator_for_interdependent_critical_infrastructures"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "ten_year_rainfall_event_extractor"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "ten_year_rainfall_event_extractor"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "failure_node_extractor_for_HECRAS_simulations_under_ten_year_rainfall_event"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "failure_node_extractor_for_HECRAS_simulations_under_ten_year_rainfall_event"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Motter_Lai_model"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "failure_node_extractor_for_HECRAS_simulations_under_ten_year_rainfall_event"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Load_Capacity_model_with_uniform_load_redistribution"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "failure_node_extractor_for_HECRAS_simulations_under_ten_year_rainfall_event"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Load_Capacity_model_with_proportional_load_redistribution"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "failure_node_extractor_for_HECRAS_simulations_under_ten_year_rainfall_event"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Load_Capacity_model_with_nearest_neighbour_load_redistribution"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "failure_node_extractor_for_HECRAS_simulations_under_ten_year_rainfall_event"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "cascade_failure_simulator_based_on_Monte_Carlo_model"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "inundation_depth_extractor_for_roads_and_water_pipes"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "road_failure_extractor_based_on_inundation_depth"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "road_failure_extractor_based_on_inundation_depth"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "water_pipe_failure_extractor_based_on_inundation_depth"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "water_pipe_failure_extractor_based_on_inundation_depth"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "initial_flood_failure_assessment_for_roads_and_water_pipes"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "service_recovery_simulator_based_on_iReCoDeS"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "electricity_and_water_service_loss_based_on_unmet_demand"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "electricity_and_water_service_loss_based_on_unmet_demand"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "electricity_recovery_time_based_on_demand_satisfaction"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "electricity_recovery_time_based_on_demand_satisfaction"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "communication_recovery_time_based_on_demand_satisfaction"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "damaged_generator_and_line_extractor"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "pre_repair_served_load_assessment_based_on_DC_power_flow"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "pre_repair_served_load_assessment_based_on_DC_power_flow"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "power_grid_recovery_plan_based_on_time_weighted_served_load"
+      }
+    }
+  },
+  {
+    "n": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "power_grid_recovery_plan_based_on_time_weighted_served_load"
+      }
+    },
+    "r": {
+      "type": "NEXT_TOOL"
+    },
+    "m": {
+      "labels": [
+        "Tool"
+      ],
+      "properties": {
+        "name": "power_grid_recovery_plan_verifier_based_on_DC_power_flow"
+      }
+    }
+  }
+]

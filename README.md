@@ -19,3 +19,9 @@ This clip shows how to update the **IIN-PRS tool kit** using the prototype.
 </p>
 
 [Full video of the tool kit update (MP4, 0:31)](https://raw.githubusercontent.com/ai4infrastructures/Smart-Agents-for-the-Pre-Rainfall-Scenarios-of-Interdependent-Infrastructure-Networks/main/Videos/Tool%20kit%20updating.mp4)
+
+## Code and data availability
+
+This repository includes the core code for the five agent patterns and 54 IIN-PRS tools, the tool knowledge graph, and input data for the Shelby County case.
+
+To request additional code, data, or implementation details, please contact the corresponding authors by email.
