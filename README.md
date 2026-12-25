@@ -2,9 +2,7 @@
 
 ### 1. Operation of the KGP-EFA agent prototype
 
-**Which facilities should be restored first?** Task R-06 asks the agent to determine the recovery order of failed facilities in Shelby County under the 100-year rainfall scenario. The objective is to maximize cumulative population served.
-
-Watch the **KGP-EFA agent** driven by **GPT-6.2 sol** in action. On the left, the KGP module generates an initial execution plan and a task-specific tool set. On the right, the EFA module calls the tools to simulate flooding with HEC-RAS and identify failed facilities.
+This clip shows the **KGP and EFA modules** running in the prototype with **GPT-6.2 sol** for task R-06.
 
 <p align="center">
   <img src="./Videos/Shown%20in%20README/kgp-efa.gif" width="100%" alt="KGP generates an execution plan and EFA runs the tools for the Shelby County case.">
@@ -14,9 +12,7 @@ Watch the **KGP-EFA agent** driven by **GPT-6.2 sol** in action. On the left, th
 
 ### 2. Updating the IIN-PRS tool kit
 
-**How can developers add a new tool to the IIN-PRS tool kit?** Here, a developer adds a tool for assessing network performance based on node accessibility.
-
-Follow the steps on screen as the developer selects the Python file and the tool knowledge graph, specifies the function name, and describes the tool’s **purpose, input, output, and effect**.
+This clip shows how to update the **IIN-PRS tool kit** using the prototype.
 
 <p align="center">
   <img src="./Videos/Shown%20in%20README/tool-kit-update.gif" width="100%" alt="The developer enters the tool description and the prototype confirms that the tool kit has been updated.">
